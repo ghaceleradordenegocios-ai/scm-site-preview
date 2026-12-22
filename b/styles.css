@@ -394,7 +394,7 @@ footer .assin { margin-top: 24px; font-family: var(--serif); font-style: italic;
 .passos p { margin-top: 10px; font-size: 15.5px; line-height: 1.55; color: rgba(241, 235, 223, 0.76); }
 
 /* ---------- Presença ---------- */
-.comarcas { margin-top: 30px; font-family: var(--serif); font-size: clamp(2.4rem, 6.4vw, 5.4rem); line-height: 0.98; letter-spacing: -0.045em; }
+.comarcas { margin-top: 30px; font-family: var(--serif); font-size: clamp(1.9rem, 4.4vw, 3.7rem); line-height: 1.04; letter-spacing: -0.045em; }
 .comarcas li { color: rgba(241, 235, 223, 0.42); transition: color 200ms var(--ease-out); }
 .comarcas li:first-child { color: var(--processo); }
 .comarcas li.longe { font-style: italic; }
@@ -451,3 +451,16 @@ footer .assin { margin-top: 24px; font-family: var(--serif); font-style: italic;
 @media (max-width: 767px) {
   .morada a.lig, footer .cols a.lig { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/* ---------- Fotografias ---------- */
+.col-foto { display: grid; gap: 14px; }
+.foto { position: relative; overflow: hidden; border-radius: 14px; border: 1px solid var(--line); aspect-ratio: 4 / 5; background: var(--toga); }
+.foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; transition: transform 600ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .foto:hover img { transform: scale(1.03); } }
+.foto-faq { margin-top: 32px; max-width: 320px; aspect-ratio: 1 / 1; }
+.quem { margin-bottom: 16px; display: flex; align-items: center; gap: 16px; }
+.quem img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: 50% 16%; border: 1px solid var(--line); }
+.quem p { color: rgba(241, 235, 223, 0.76); font-size: 15.5px; }
+.quem strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 1.3rem; letter-spacing: -0.02em; color: var(--processo); }
+@media (max-width: 1023px) { .foto-faq { display: none; } }
+@media (prefers-reduced-motion: reduce) { .foto img { transition: none; } .foto:hover img { transform: none; } }
